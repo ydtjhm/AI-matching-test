@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #E11D48; /* rose-600 */
+  --brand-trust: #1D4ED8; /* blue-700 */
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-white text-gray-900 antialiased; }
+
+
+
+
+
